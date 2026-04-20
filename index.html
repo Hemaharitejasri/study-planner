@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Smart Study Planner</h1>
+
+    <input type="text" id="subject" placeholder="Enter Subject">
+
+    <select id="priority">
+        <option value="High">High</option>
+        <option value="Medium">Medium</option>
+        <option value="Low">Low</option>
+    </select>
+
+    <button onclick="addSubject()">Add</button>
+
+    <h3 id="progress">Progress: 0 / 0</h3>
+
+    <ul id="list"></ul>
+
+    <br><br>
+
+    <input type="number" id="days" placeholder="Enter number of days">
+    <button onclick="generatePlan()">Generate Plan</button>
+
+    <ul id="plan"></ul>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
